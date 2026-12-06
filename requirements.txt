@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+networkx
+torch
+torch_geometric
+umap-learn

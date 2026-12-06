@@ -1,0 +1,21 @@
+# Data (besar, unduh dari Kaggle)
+data/raw/
+data/clean/
+*.zip
+
+# Model & tensor
+models/*
+!models/.gitkeep
+*.pt
+*.pth
+
+# Jupyter & Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Sistem
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
