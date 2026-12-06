@@ -56,7 +56,7 @@ File yang digunakan: `ratings.csv`, `books.csv`, `to_read.csv`, `book_tags.csv`,
 
 | Nama | NIM | Bagian |
 |---|---|---|
-| Bintang | ... | Data & EDA |
-| Awa | ... | Graf & Fitur |
-| Apis | ... | Model GraphSAGE |
-| Nia | ... | Evaluasi, Repo & Laporan |
+| Bintang Prananda Putra | 23031554131 | Data & EDA |
+| Tsalma Masytha Zahwa | 23031554103 | Graf & Fitur |
+| Hafiz Ramadhan | 23031554049 | Model GraphSAGE |
+| Hannia Hary Putri | 23031554077 | Evaluasi, Repo & Laporan |
